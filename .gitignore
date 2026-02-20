@@ -1,0 +1,23 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Virtual env
+myenv/
+venv/
+.env
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Output data
+data/
+*.sqlite
+*.csv
+
+# Pytest
+.pytest_cache/
+.idea/
